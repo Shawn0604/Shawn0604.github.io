@@ -48,7 +48,7 @@ Plain HTML, CSS and JavaScript. No framework and no build step, served straight 
 ### `projects.html`：完整作品索引
 
 - 頁首：標題、說明，以及三個統計數字（專案數、上線或使用中、背後的 repo 數）。三個數字都是自動算的。
-- 狀態篩選：All / Live / In use / Prototype / Research / Archived。這是一顆浮動的玻璃膠囊，往下捲時會停在導覽列下方。
+- 狀態篩選：All / Live / In use / In progress / Prototype / Research / Archived。這是一顆浮動的玻璃膠囊，往下捲時會停在導覽列下方。
 - 分組：Built at work、Side projects、AI and data research、Earlier web projects。
 - Practice：練習用的 repo，只列名稱。
 
@@ -109,6 +109,7 @@ Shawn0604.github.io/
 |---|---|---|---|
 | `live` | Live | 琥珀色 | 已經上線，任何人都能使用 |
 | `in-use` | In use | 綠色 | 公司內部正在使用 |
+| `in-progress` | In progress | 琥珀色空心圓點 | 還在做、還沒正式上線 |
 | `prototype` | Prototype | 藍色 | MVP 或展示版 |
 | `research` | Research | 紫色 | 研究性質 |
 | `archived` | Archived | 灰色 | 已經不再維護 |
@@ -159,16 +160,16 @@ GitHub Pages 會讓瀏覽器把檔案快取 **10 分鐘**。如果只更新了�
 
 ```html
 <!-- index.html 和 projects.html -->
-<link rel="stylesheet" href="css/glass.css?v=14">
+<link rel="stylesheet" href="css/glass.css?v=15">
 
 <!-- index.html 和 projects.html -->
-<script src="js/site.js?v=14"></script>
+<script src="js/site.js?v=15"></script>
 
 <!-- projects.html -->
-<script src="data/projects.js?v=14"></script>
+<script src="data/projects.js?v=15"></script>
 ```
 
-目前的版本號是 `v=14`。改 `index.html`、`projects.html` 本身不用改版本號。
+目前的版本號是 `v=15`。改 `index.html`、`projects.html` 本身不用改版本號。
 
 ---
 

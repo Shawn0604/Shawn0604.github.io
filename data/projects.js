@@ -2,7 +2,7 @@
   Every project on projects.html comes from this file.
   To add one: copy an entry into the right group and edit it.
 
-  status: "live" | "in-use" | "prototype" | "research" | "archived"
+  status: "live" | "in-use" | "in-progress" | "prototype" | "research" | "archived"
   links:  { live: "https://...", code: "https://github.com/..." }   (leave out what doesn't exist)
   repos:  the GitHub repos the project covers. Private ones are shown as names only.
 */
@@ -89,10 +89,18 @@ window.PROJECT_GROUPS = [
         name: "Five-Minute Morning 早上五分鐘",
         year: "2026",
         status: "live",
-        blurb: "A daily email of a dozen market and tech picks from news and podcasts. Readers choose which sections they get.",
-        tags: ["Google Apps Script", "Cloudflare Pages", "Email"],
-        links: { live: "https://fiveminute-5hu.pages.dev" },
+        blurb: "A daily market and tech brief in Chinese and three regional English editions, written by scheduled Claude agents. Readers get it by email, LINE or Telegram, and every issue goes out to Threads, Facebook and Instagram with a short video.",
+        tags: ["Claude agents", "GitHub Actions", "Apps Script", "Cloudflare Pages", "LINE / Telegram bots"],
+        links: { live: "https://fiveminute.today" },
         repos: ["podcast-collection"]
+      },
+      {
+        name: "Fatal Detail 致命細節",
+        year: "2026",
+        status: "in-progress",
+        blurb: "A faceless short-video channel. Each episode opens an old case file, like an air crash or a space mission, and finds the one detail that decided the outcome. The first episode's script, fact-check and narration are done.",
+        tags: ["YouTube Shorts", "Python", "Gemini TTS", "Fact-checking"],
+        repos: ["Fatal-Detail"]
       },
       {
         name: "Taiwan Market Morning Brief",
