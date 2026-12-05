@@ -240,7 +240,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .feature h3 span { font-family: var(--f-tc); font-stretch: 100%; font-weight: 700; font-size: .55em; letter-spacing: .08em; color: var(--muted); margin-left: .35em; }
 .feature .sub { margin-top: 12px; font-size: 1.12rem; line-height: 1.5; }
 .feature .fig { margin-top: 26px; }
-@media (max-width: 420px) { .feature .fig { gap: 20px; } .feature .fig b { font-size: 2.1rem; } }
+@media (max-width: 420px) { .feature .fig { gap: 16px; } .feature .fig b { font-size: 1.8rem; } }
 .feature ul { display: grid; gap: 10px; color: var(--muted); font-size: 15.5px; }
 .feature li { position: relative; padding-left: 20px; }
 .feature li::before { content: "→"; position: absolute; left: 0; top: .05em; color: var(--cable); font-family: var(--f-mono); font-size: 13px; }
@@ -540,24 +540,24 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <article class="feature">
         <div class="feature-text">
           <div class="feature-top">
-            <img src="images/tuya-icon.png" alt="" width="48" height="48">
-            <span class="live"><span class="pulse" aria-hidden="true"></span>In progress · Live</span>
+            <img src="images/fiveminute-icon.png" alt="" width="48" height="48">
+            <span class="live"><span class="pulse" aria-hidden="true"></span>Live · Every morning</span>
           </div>
-          <h3>TUYA<span lang="zh-Hant">突雅</span></h3>
-          <p class="sub">An IELTS learning site for Taiwanese test takers: learn one technique in two minutes, on your commute.</p>
-          <div class="fig"><div><b>21</b><span>technique games</span></div><div><b>4</b><span>IELTS skills</span></div><div><b>4,405</b><span>voice clips</span></div></div>
+          <h3>Five-Minute Morning<span lang="zh-Hant">早上五分鐘</span></h3>
+          <p class="sub">A daily market and tech brief: only the stories that matter, what happened and how it affects you. In Chinese, and in English for Asia, Europe and the Americas, each sent in the reader's local morning.</p>
+          <div class="fig"><div><b>114K</b><span>total views</span></div><div><b>45.6K</b><span>top short</span></div><div><b>4</b><span>editions</span></div></div>
           <ul>
-            <li>One-to-three-minute games that teach listening, reading, writing and speaking techniques, with mistakes queued for spaced review.</li>
-            <li>Next.js 16 on Cloudflare Workers (OpenNext) and Supabase, with Google / email sign-in, cloud sync and an admin dashboard.</li>
-            <li>Every clip pre-recorded with the open-source Kokoro model in British and American voices, spot-checked with speech recognition.</li>
+            <li>Scheduled Claude agents write each issue from podcasts, news and official data that GitHub Actions collect overnight. Check scripts stop an issue with a wrong link or source.</li>
+            <li>Readers subscribe by email, LINE or Telegram. Every issue is also posted to Facebook, Instagram, Threads and YouTube with a daily short video. The first three weeks drew about 114,000 views, 45,600 of them on one short.</li>
+            <li>An admin dashboard tracks reach on every platform, and a nightly loop A/B-tests the short videos and keeps the winner.</li>
           </ul>
-          <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Cloudflare Workers</span><span class="tag">Supabase</span><span class="tag">Kokoro TTS</span></div>
-          <a class="btn solid go" href="https://tuyaielts.com" target="_blank" rel="noopener">Visit tuyaielts.com ↗</a>
+          <div class="tags"><span class="tag">Claude agents</span><span class="tag">GitHub Actions</span><span class="tag">Apps Script</span><span class="tag">Cloudflare Pages</span><span class="tag">LINE / Telegram bots</span></div>
+          <a class="btn solid go" href="https://fiveminute.today" target="_blank" rel="noopener">Subscribe at fiveminute.today ↗</a>
         </div>
-        <a class="feature-shot" href="https://tuyaielts.com" target="_blank" rel="noopener" aria-label="Open tuyaielts.com">
+        <a class="feature-shot" href="https://fiveminute.today" target="_blank" rel="noopener" aria-label="Open fiveminute.today">
           <div class="browser">
-            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>tuyaielts.com</span></div>
-            <img src="images/tuya-home.jpg" alt="TUYA home page showing today's three IELTS technique games" width="800" height="506" loading="lazy">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>fiveminute.today</span></div>
+            <img src="images/fiveminute-home.jpg" alt="Five-Minute Morning home page with the subscribe form and today's top three stories" width="800" height="506" loading="lazy">
           </div>
         </a>
       </article>
@@ -616,17 +616,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <a class="btn go-sm" href="https://jiuyou-tw.pages.dev" target="_blank" rel="noopener">Open Jiuyou ↗</a>
         </article>
         <article class="proj">
-          <div class="fig"><div><b>4</b><span>editions</span></div><div><b>3</b><span>ways to subscribe</span></div></div>
-          <span class="live"><span class="pulse" aria-hidden="true"></span>Live</span>
-          <h3>Five-Minute Morning <span class="tc" lang="zh-Hant">早上五分鐘</span></h3>
-          <p class="why">A daily market and tech brief: only the stories that matter, what happened and how it affects you. In Chinese, and in English for Asia, Europe and the Americas, each sent in the reader's local morning.</p>
+          <div class="fig"><div><b>21</b><span>technique games</span></div><div><b>4,405</b><span>voice clips</span></div></div>
+          <span class="live"><span class="pulse" aria-hidden="true"></span>In progress · Live</span>
+          <h3>TUYA <span class="tc" lang="zh-Hant">突雅</span></h3>
+          <p class="why">An IELTS learning site for Taiwanese test takers: learn one technique in two minutes, on your commute.</p>
           <ul>
-            <li>Scheduled Claude agents write each issue from podcasts, news and official data that GitHub Actions collect overnight. Check scripts stop an issue with a wrong link or source.</li>
-            <li>Readers subscribe by email, LINE or Telegram and get their own version. Every issue is also posted to Threads, Facebook and Instagram, with a daily short video.</li>
-            <li>An admin dashboard tracks reach on every platform, and a nightly loop A/B-tests the short videos and keeps the winner.</li>
+            <li>One-to-three-minute games for listening, reading, writing and speaking techniques, with mistakes queued for spaced review.</li>
+            <li>Next.js 16 on Cloudflare Workers and Supabase, with Google / email sign-in, cloud sync and an admin dashboard.</li>
+            <li>Every clip pre-recorded with the open-source Kokoro model in British and American voices.</li>
           </ul>
-          <div class="tags"><span class="tag">Claude agents</span><span class="tag">GitHub Actions</span><span class="tag">Apps Script</span><span class="tag">Cloudflare Pages</span><span class="tag">LINE / Telegram bots</span></div>
-          <a class="btn go-sm" href="https://fiveminute.today" target="_blank" rel="noopener">Subscribe ↗</a>
+          <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Cloudflare Workers</span><span class="tag">Supabase</span><span class="tag">Kokoro TTS</span></div>
+          <a class="btn go-sm" href="https://tuyaielts.com" target="_blank" rel="noopener">Visit TUYA ↗</a>
         </article>
       </div>
 

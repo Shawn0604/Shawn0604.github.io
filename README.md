@@ -39,7 +39,7 @@ Plain HTML, CSS and JavaScript. No framework and no build step, served straight 
 | Hero | `#top` | 名字、一句話介紹、按鈕，右邊是「Office cat cam」貓咪攝影機 |
 | About | `#about` | 自我介紹，旁邊用 traceroute 終端機畫面呈現經歷路線 |
 | Experience | `#experience` | 工作經歷：時間、職稱、細節 |
-| Projects | `#projects` | 精選專案：TUYA 大卡片、3 張專案卡、早期作品，最下面是「See all projects →」 |
+| Projects | `#projects` | 精選專案：早上五分鐘大卡片、3 張專案卡、早期作品，最下面是「See all projects →」 |
 | Skills | `#skills` | 「What's in the rack」，四張技能卡片，下面是語言能力 |
 | Education | `#education` | RMIT（即將入學）、台師大 |
 | About me | `#me` | 「Off the clock」生活照：一次顯示一張，每 5 秒自動換下一張。點照片會用毛玻璃視窗放大 |
@@ -70,7 +70,9 @@ Shawn0604.github.io/
 │   └── site.js         兩頁共用的互動：深淺色切換、手機選單、捲動淡入、跟著滑鼠的玻璃反光
 ├── images/
 │   ├── me/             About me 的生活照（已縮到 1000px 寬）
-│   ├── tuya-home.jpg   首頁 TUYA 卡片的截圖（800×506）
+│   ├── fiveminute-home.jpg  首頁大卡片（早上五分鐘）的截圖（800×506）
+│   ├── fiveminute-icon.png  早上五分鐘的圖示
+│   ├── tuya-home.jpg   TUYA 的截圖（目前沒用到，換回大卡片時可用）
 │   └── tuya-icon.png   TUYA 的圖示（48×48）
 ├── favicon.svg / favicon.ico / favicon-16x16.png / favicon-32x32.png
 │                       分頁圖示（橘色貓咪）。改圖示時，記得把 HTML 裡圖示網址的 ?v= 加 1
@@ -122,9 +124,9 @@ Shawn0604.github.io/
 
 首頁的精選專案是**直接寫在 `index.html` 裡的**，不會讀 `data/projects.js`。要改的話，搜尋 `id="projects"`：
 
-- `<article class="feature">`：最上面的大卡片（目前是 TUYA）。截圖放在 `images/`，建議尺寸 800×506。
+- `<article class="feature">`：最上面的大卡片（目前是早上五分鐘，TUYA 放在下面的 Also live）。截圖放在 `images/`，建議尺寸 800×506。
 - `<article class="proj">`：下面的三張卡片。`.fig` 裡放大數字，`ul` 裡放三個重點，`.tags` 放技術標籤。
-- `<div class="projects side">`：「Also live」區塊，放已經上線的 side project（目前是揪友、早上五分鐘），每張卡片有開啟網站的按鈕。
+- `<div class="projects side">`：「Also live」區塊，放已經上線的 side project（目前是揪友、TUYA），每張卡片有開啟網站的按鈕。
 - `<div class="earlier">`：早期作品的三個連結。
 
 > 首頁放精選，`projects.html` 放全部。新增專案時通常只要改 `data/projects.js`，除非要把它升級成首頁精選。
